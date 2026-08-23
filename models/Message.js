@@ -1,5 +1,5 @@
 const mongoose = require("mongoose");
-
+console.log("Message model loaded");
 const messageSchema = new mongoose.Schema({
   id: { type: String, required: true, unique: true, index: true },
   conversationId: { type: String, required: true, index: true },
